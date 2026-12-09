@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Photos from Lesotho Tourist Destinations</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <img src="logo.jpg" alt="Lesotho Flag">
+    <p>Lesotho Tourism Website</p>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav navlinks">
+        <li class="nav-item"><button><a href="index.html">Home</a></button></li>
+        <li class="nav-item"><button><a href="about.html">Accommodations</a></button></li>
+        <li class="nav-item"><button><a href="services.html">Services</a></button></li>
+        <li class="nav-item"><button><a href="gallery.html">Gallery</a></button></li>
+        <li class="nav-item"><button><a href="contacts.html">Contacts</a></button></li>
+        <li class="nav-item"><button id="themeBtn" type="button">Dark mode</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="center">
+  <header class="page-header">
+    <h1>Photo Gallery</h1>
+    
+    <p class="intro">Photos from our destinations, accommodation and activities.</p>
+  </header>
+</section>
+  <main class="container">
+
+    <div class="tools">
+      <div class="row g-2">
+        <div class="col-12 col-md-8">
+          <input type="text" id="searchBox" class="form-control" placeholder="Search photos...">
+        </div>
+        <div class="col-12 col-md-4">
+          <select id="filterBox" class="form-select">
+            <option value="all">All</option>
+            <option value="destinations">Destinations</option>
+            <option value="accommodation">Accommodation</option>
+            <option value="activities">Activities</option>
+          </select>
+        </div>
+      </div>
+      <p id="noResults" class="d-none">No photos found.</p>
+    </div>
+
+    <div class="row g-3">
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="wf.jpg" class="img-fluid rounded pic" alt="Maletsunyane Falls" loading="lazy">
+          <figcaption>Maletsunyane Falls</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="kd.jpg" class="img-fluid rounded pic" alt="Katse Dam" loading="lazy">
+          <figcaption>Katse Dam</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="np.jpg" class="img-fluid rounded pic" alt="Sehlabathebe National Park" loading="lazy">
+          <figcaption>Sehlabathebe National Park</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="hhs.jpg" class="img-fluid rounded pic" alt="Kome Caves" loading="lazy">
+          <figcaption>Kome Caves</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="BG.jpg" class="img-fluid rounded pic" alt="Afriski Resort" loading="lazy">
+          <figcaption>Afriski Resort</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="thb.jpg" class="img-fluid rounded pic" alt="Thaba Bosiu" loading="lazy">
+          <figcaption>Thaba Bosiu</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="activities">
+        <figure class="card h-100">
+          <img src="hnw.jpg" class="img-fluid rounded pic" alt="Hiking and nature walks" loading="lazy">
+          <figcaption>Hiking and nature walks</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="activities">
+        <figure class="card h-100">
+          <img src="pt.jpg" class="img-fluid rounded pic" alt="Pony trekking" loading="lazy">
+          <figcaption>Pony trekking</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="activities">
+        <figure class="card h-100">
+          <img src="sc.jpg" class="img-fluid rounded pic" alt="Sightseeing" loading="lazy">
+          <figcaption>Sightseeing</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="activities">
+        <figure class="card h-100">
+          <img src="ss.jpg" class="img-fluid rounded pic" alt="Skiing and snowboarding" loading="lazy">
+          <figcaption>Skiing and snowboarding</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="activities">
+        <figure class="card h-100">
+          <img src="fd.jpg" class="img-fluid rounded pic" alt="Cultural food" loading="lazy">
+          <figcaption>Cultural food</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="activities">
+        <figure class="card h-100">
+          <img src="lsc.jpg" class="img-fluid rounded pic" alt="Cultural activities" loading="lazy">
+          <figcaption>Cultural activities</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="accommodation">
+        <figure class="card h-100">
+          <img src="sml.jpg" class="img-fluid rounded pic" alt="Maletsunyane Gardens Lodge" loading="lazy">
+          <figcaption>Maletsunyane Gardens Lodge</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="accommodation">
+        <figure class="card h-100">
+          <img src="kl.jpg" class="img-fluid rounded pic" alt="Bokong lodge terrace" loading="lazy">
+          <figcaption>Bokong lodge terrace</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="destinations">
+        <figure class="card h-100">
+          <img src="thr.jpg" class="img-fluid rounded pic" alt="Thaba Bosiu Cultural Village" loading="lazy">
+          <figcaption>Thaba Bosiu Cultural Village</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 item" data-category="accommodation">
+        <figure class="card h-100">
+          <img src="km.jpg" class="img-fluid rounded pic" alt="Blue Mountain Inn" loading="lazy">
+          <figcaption>Blue Mountain Inn</figcaption>
+        </figure>
+      </div>
+    </div>
+
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="footer-text">
+    <h2>2026 Lesotho Tours. All rights reserved.</h2>
+      <p>Discover Lesotho with us. From Maletsunyane Falls to Sehlabathebe National Park and many more.</p>
+      <p>Contacts: 55765675 | Email: lesothotour@gmail.com</p>
+
+      <div class="footer-buttons">
+         <button><a href="services.html" class="button">Previous</a></button>
+         <button><a href="contacts.html" class="button">Book Now</a></button>
+          <button><a href="contacts.html" class="button">Next</a></button>
+      </div> 
+    </div>
+    <div class="footer-logo">
+      <img src="logo.jpg" alt="Lesotho Tours logo">
+      <p>ABOVE SEA LEVEL, BEYOND EXPECTATIONS.</p>
+    </div>
+  </footer>
+
+  <div id="bigBox" class="d-none">
+    <img id="bigImg" src="" alt="">
+    <p>Click anywhere to close</p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,501 @@
+body{
+	background-color: lightblue;
+  color: black;
+  font-family: arial, sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+}
+
+button, input, select, textarea{
+  font-family: arial, sans-serif;
+}
+
+h1{
+  font-size: 32px;
+}
+
+h2{
+  font-size: 26px;
+}
+
+h3{
+  font-size: 20px;
+}
+
+.navbar{
+	background-color: darkgrey;
+}
+.navbar img{
+  width: 70px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.navbar p{
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 auto 0 0;
+}
+
+.navlinks{
+	display: flex;
+	gap: 10px;
+  margin: 0;
+}
+
+.navlinks button, .footer-buttons button{
+  padding: 0;
+}
+
+.navlinks a, .footer-buttons a{
+  display: block;
+  padding: 6px 12px;
+}
+
+#themeBtn {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 6px 12px;
+}
+
+#themeBtn:hover {
+  background-color: white;
+  color: black;
+}
+
+section{
+	background-color: lightpink;
+	
+}
+.grid-3{
+  padding: 20px;
+}
+
+.box-grid{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+  margin-top: 20px;
+}
+
+
+.box1 {
+  background-color: grey;
+  border: 2px solid white;
+    border-radius: 10px;  
+  width: 100%;
+  min-height: 300px;
+  padding: 15px;
+}
+.map img{
+	width: 100%;
+	max-width: 400px;
+	height: auto;
+}
+
+
+.box2 {
+	background-color: grey;
+    border: 2px solid white;
+    border-radius: 10px;
+	width: 100%;
+	height: 300px;
+  padding: 15px;
+  overflow-y: auto;
+
+
+}
+
+span {
+  display: inline-block;
+  background-color: seagreen;
+  color: white;
+  font-size: 15px;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  color: black;
+  background-color: gray;
+  border: 2px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: white;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover; 
+}
+.center{
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px 15px;
+}
+.card-body {
+  padding: 12px 15px 15px;
+}
+
+button {
+  background-color: white;
+  color: black;
+  display: inline-block;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 6px 12px;
+  text-decoration: none;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+}
+
+
+.hh{
+  background-color: gray;
+  border: 2px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-grid-2{
+  margin-top: 20px;
+}
+
+.hh h3, .hh p{
+  padding: 0 12px;
+}
+
+.hh span{
+  margin: 0 12px 12px;
+}
+
+.hh{
+  margin-bottom: 20px;
+}
+
+.hh img{
+    display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover; 
+}
+
+.form-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.Bookings, .Calculator, .Message{
+  background-color: whitesmoke;
+  color: black;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.field{
+  margin-bottom: 12px;
+}
+
+.field label, legend{
+  display: block;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.field input, .field select, .field textarea{
+  box-sizing: border-box;
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+fieldset{
+  margin-bottom: 5px;
+}
+
+legend{
+  font-size: 16px;
+  float: none;
+}
+
+.radio-group{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.error{
+  display: block;
+  background-color: transparent;
+  color: darkred;
+  font-size: 14px;
+  padding: 0;
+  border-radius: 0;
+}
+
+.success{
+  color: darkgreen;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.SubmitBtn:hover, .CancelBtn:hover{
+  opacity: 0.8;
+}
+
+.SubmitBtn{
+  background-color: teal;
+  color: white;
+}
+
+.CancelBtn{
+  background-color: darkred;
+  color: white;
+}
+
+.site-footer h2 {
+  font-size: 22px;
+}
+
+.site-footer {
+  background-color: grey;
+  color: white;
+  padding: 25px 20px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.footer-logo {
+  text-align: center;
+}
+
+.footer-logo img {
+  width: 110px;
+  border-radius: 10px;
+}
+
+.btn-dark:hover {
+  background-color: teal;
+  border-color: teal;
+}
+
+body.dark {
+  background-color: black;
+  color: whitesmoke;
+}
+
+body.dark nav, footer{
+  background-color: gray;
+}
+body.dark .card, .box1, .box2{
+  border: 2px solid white;
+}
+
+body.dark section{
+  background-color: black;
+  color: white;
+}
+body.dark .card, .box1, .box2, .hh{
+  background-color: gray;
+}
+body.dark .pic:hover {
+  outline-color: white;
+}
+
+body.dark .error {
+  color: red;
+}
+footer{
+  background-color: grey;
+}
+
+body.dark .Bookings, body.dark .Calculator, body.dark .Message{
+  background-color: dimgray;
+  color: white;
+  border-color: white;
+}
+
+body.dark .error{
+  color: pink;
+}
+
+body.dark .success{
+  color: lightgreen;
+}
+
+.tools {
+  margin: 20px 0;
+}
+
+.tools input, .tools select, .tools input:focus, .tools select:focus {
+  background-color: gray;
+  color: black;
+  border: 1px solid black;
+}
+
+.tools input::placeholder {
+  color: black;
+}
+
+.card figcaption {
+  padding: 8px;
+  text-align: center;
+}
+
+.pic {
+  cursor: pointer;
+}
+
+#bigBox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  cursor: pointer;
+}
+
+#bigBox.d-none {
+  display: none;
+}
+
+#bigBox img {
+  max-width: 90%;
+  max-height: 80%;
+}
+
+#bigBox p {
+  color: white;
+  margin-top: 10px;
+}
+
+.navbar-toggler {
+  background-color: white;
+}
+
+@media (min-width: 992px){
+  .navbar-collapse {
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 991px){
+  .navlinks{
+    padding: 10px 0;
+    gap: 8px;
+  }
+
+  .navlinks button{
+    width: 100%;
+  }
+}
+
+@media (max-width: 992px){
+  .card-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px){
+  h1{
+    font-size: 26px;
+  }
+
+  h2{
+    font-size: 22px;
+  }
+
+  h3{
+    font-size: 18px;
+  }
+
+  .center{
+    font-size: 16px;
+  }
+
+  .navbar img{
+    width: 50px;
+  }
+
+  .navbar p{
+    font-size: 18px;
+  }
+
+  .card-grid{
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .grid-3{
+    padding: 15px;
+  }
+
+  .box-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .box1, .box2{
+    height: auto;
+    min-height: 0;
+  }
+
+  .form-grid{
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+
+  .radio-group{
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .site-footer h2{
+    font-size: 18px;
+  }
+
+  .footer-buttons{
+    flex-wrap: wrap;
+  }
+}

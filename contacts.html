@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Bookings for Lesotho Tourism</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     
+     <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <img src="logo.jpg" alt="Lesotho Flag">
+    <p>Lesotho Tourism Website</p>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav navlinks">
+        <li class="nav-item"><button><a href="index.html">Home</a></button></li>
+        <li class="nav-item"><button><a href="about.html">Accommodations</a></button></li>
+        <li class="nav-item"><button><a href="services.html">Services</a></button></li>
+        <li class="nav-item"><button><a href="gallery.html">Gallery</a></button></li>
+        <li class="nav-item"><button><a href="contacts.html">Contacts</a></button></li>
+        <li class="nav-item"><button id="themeBtn" type="button">Dark mode</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <section class="center">
+       <header>
+          <h1>Contact us here for more Info</h1>
+        </header>
+    </section>
+
+<main class="form-grid">
+
+<div class="Bookings">
+<form id="bookingForm" novalidate>
+  <h2>Bookings</h2>
+
+  <div class="field">
+    <label for="fname">Full name</label>
+    <input type="text" id="fname" name="fname" required>
+    <span class="error" id="nameError"></span>
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <span class="error" id="emailError"></span>
+  </div>
+
+  <div class="field">
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" name="phone" placeholder="e.g. 55765675" required>
+    <span class="error" id="phoneError"></span>
+  </div>
+
+  <div class="field">
+    <label for="travelDate">Travel date</label>
+    <input type="date" id="travelDate" name="travelDate" required>
+    <span class="error" id="dateError"></span>
+  </div>
+
+  <div class="field">
+    <label for="destination">Main destination</label>
+    <select id="destination" name="destination" required>
+      <option value="">... Select a destination ...</option>
+      <option value="maletsunyane">Maletsunyane Falls</option>
+      <option value="katse">Katse Dam</option>
+      <option value="sehlabathebe">Sehlabathebe National Park</option>
+      <option value="kome-caves">Kome Caves</option>
+      <option value="afriski">Afriski Resort</option>
+      <option value="thaba-bosiu">Thaba Bosiu</option>
+    </select>
+    <span class="error" id="destError"></span>
+  </div>
+
+  <fieldset>
+    <legend>Accommodation type (per person, per night)</legend>
+    <div class="radio-group">
+      <label><input type="radio" name="accommodation" value="hotel" data-price="900"> Hotel (M900)</label>
+      <label><input type="radio" name="accommodation" value="dorms" data-price="250"> Dorms (M250)</label>
+      <label><input type="radio" name="accommodation" value="camping" data-price="150"> Camping (M150)</label>
+      <label><input type="radio" name="accommodation" value="lodges" data-price="650"> Lodges (M650)</label>
+      <label><input type="radio" name="accommodation" value="homestay" data-price="400"> Homestay (M400)</label>
+      <label><input type="radio" name="accommodation" value="guesthouse" data-price="500"> Guesthouse (M500)</label>
+    </div>
+  </fieldset>
+  <span class="error" id="accError"></span>
+
+  <div class="field">
+    <label for="people">Number of people</label>
+    <input type="number" id="people" name="people" min="1" max="20" value="1">
+    <span class="error" id="peopleError"></span>
+  </div>
+
+  <div class="field">
+    <label for="nights">Number of nights</label>
+    <input type="number" id="nights" name="nights" min="1" max="30" value="1">
+    <span class="error" id="nightsError"></span>
+  </div>
+
+  <button type="submit" class="SubmitBtn">Book now</button>
+  <button type="reset" class="CancelBtn">Cancel</button>
+
+  <p class="success" id="bookingSuccess"></p>
+</form>
+</div>
+
+<div class="Calculator">
+  <h2>Cost Calculator</h2>
+  <p>Prices come from our Services and Accommodations pages. Skiing is only available from June to August.</p>
+
+  <div class="field">
+    <label for="calcActivity">Activity (price per person)</label>
+    <select id="calcActivity">
+      <option value="">... Select an activity ...</option>
+      <option value="150" data-min="1" data-max="15">Hiking &amp; nature walks - M150 (1 to 15 people)</option>
+      <option value="350" data-min="1" data-max="10">Pony trekking - M350 (1 to 10 people)</option>
+      <option value="120" data-min="1" data-max="20">Sightseeing - M120 (1 to 20 people)</option>
+      <option value="600" data-min="1" data-max="12">Skiing &amp; snowboarding - M600 (1 to 12 people)</option>
+      <option value="200" data-min="2" data-max="20">Cultural food - M200 (2 to 20 people)</option>
+      <option value="180" data-min="2" data-max="25">Cultural activities - M180 (2 to 25 people)</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="calcAcc">Accommodation (price per person, per night)</label>
+    <select id="calcAcc">
+      <option value="">... Select accommodation ...</option>
+      <option value="900">Hotel - M900</option>
+      <option value="250">Dorms - M250</option>
+      <option value="150">Camping - M150</option>
+      <option value="650">Lodges - M650</option>
+      <option value="400">Homestay - M400</option>
+      <option value="500">Guesthouse - M500</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="calcPeople">Number of people</label>
+    <input type="number" id="calcPeople" min="1" max="25" value="1">
+  </div>
+
+  <div class="field">
+    <label for="calcNights">Number of nights</label>
+    <input type="number" id="calcNights" min="1" max="30" value="1">
+  </div>
+
+  <button type="button" id="calcBtn" class="SubmitBtn">Calculate</button>
+  <button type="button" id="calcReset" class="CancelBtn">Clear</button>
+
+  <p id="calcResult" aria-live="polite"></p>
+</div>
+
+<div class="Message">
+  <form id="MessageForm" novalidate>
+    <h2>Send us a message</h2>
+
+    <div class="field">
+      <label for="msgName">Your name</label>
+      <input type="text" id="msgName" name="msgName" required>
+      <span class="error" id="msgNameError"></span>
+    </div>
+
+    <div class="field">
+      <label for="msgEmail">Your email</label>
+      <input type="email" id="msgEmail" name="msgEmail" required>
+      <span class="error" id="msgEmailError"></span>
+    </div>
+
+    <div class="field">
+      <label for="msgSubject">Subject</label>
+      <input type="text" id="msgSubject" name="msgSubject" required>
+      <span class="error" id="msgSubjectError"></span>
+    </div>
+
+    <div class="field">
+      <label for="msgText">Message</label>
+      <textarea id="msgText" name="msgText" rows="5" required></textarea>
+      <span class="error" id="msgTextError"></span>
+    </div>
+
+    <button type="submit" class="SubmitBtn">Send message</button>
+    <button type="reset" class="CancelBtn">Clear</button>
+
+    <p class="success" id="msgSuccess"></p>
+  </form>
+</div>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-text">
+    <h2>2026 Lesotho Tours. All rights reserved.</h2>
+      <p>Discover Lesotho with us. From Maletsunyane Falls to Sehlabathebe National Park and many more.</p>
+      <p>Contacts: 55765675 | Email: lesothotour@gmail.com</p>
+
+      <div class="footer-buttons">
+         <button><a href="gallery.html" class="button">Previous</a></button>
+         <button><a href="index.html" class="button">Home</a></button>
+      </div>
+    </div>
+    <div class="footer-logo">
+      <img src="logo.jpg" alt="Lesotho Tours logo">
+      <p>ABOVE SEA LEVEL, BEYOND EXPECTATIONS.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
